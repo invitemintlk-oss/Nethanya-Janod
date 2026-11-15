@@ -74,7 +74,7 @@ export default function App() {
     );
   }
 
-  const weddingDate = new Date("2026-12-12T11:00:00");
+  const weddingDate = new Date("2027-02-14T11:00:00");
 
   return (
     <div className="font-sans text-stone-800 bg-brand-ivory overflow-hidden selection:bg-brand-beige-deep/20">
@@ -110,8 +110,8 @@ export default function App() {
           transition={{ duration: 10, ease: "easeOut" }}
         >
           <img
-            src="/44.jpg"
-            alt="Ann and Crishan sunset"
+            src="/pre/gallery-4.webp"
+            alt="Chalani and Achintha sunset"
             className="w-full h-full object-cover opacity-55"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0E140F] via-[#0E140F]/70 to-[#0E140F]/40" />
@@ -135,7 +135,7 @@ export default function App() {
           {/* Crest, gilded */}
           <img
             src="/bgr.png"
-            alt="Ann and Crishan Crest"
+            alt="Chalani and Achintha Crest"
             className="w-24 sm:w-28 mb-8 mix-blend-screen"
             style={{ filter: 'invert(1) sepia(1) saturate(2.2) hue-rotate(-12deg) brightness(0.85)' }}
           />
@@ -154,10 +154,10 @@ export default function App() {
             With love
           </p>
           <h2 className="font-script text-[3.6rem] sm:text-8xl leading-[1.15] text-[#F6EEDC] drop-shadow-lg">
-            Ann &amp; Crishan
+            Chalani &amp; Achintha
           </h2>
           <span className="font-engraved font-semibold tracking-[0.45em] pl-[0.45em] text-[11px] sm:text-xs text-[#E6D3A3] mt-2">
-            12 · 12 · 2026
+            14 · 02 · 2027
           </span>
 
           <div className="mt-20 pt-6 border-t border-[#C6AA76]/25 w-full max-w-xs">

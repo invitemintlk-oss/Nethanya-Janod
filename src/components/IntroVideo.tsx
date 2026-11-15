@@ -72,7 +72,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
           className="font-engraved font-semibold uppercase text-[10px] sm:text-xs text-[#E6D3A3] pl-[0.42em]"
           style={{ textShadow: '0 2px 10px rgba(0,0,0,0.6)' }}
         >
-          Ann &amp; Crishan
+          Chalani &amp; Achintha
         </motion.p>
 
         <motion.div
@@ -118,7 +118,7 @@ export const IntroVideo: React.FC<IntroVideoProps> = ({ onComplete }) => {
           className="font-engraved font-semibold tracking-[0.45em] pl-[0.45em] text-[11px] sm:text-[13px] text-[#E6D3A3] mt-4"
           style={{ textShadow: '0 2px 10px rgba(0,0,0,0.6)' }}
         >
-          12 · 12 · 2026
+          14 · 02 · 2027
         </motion.p>
       </div>
 

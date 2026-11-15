@@ -37,7 +37,7 @@ export const RSVPForm: React.FC = () => {
   return (
     <div className="w-full relative overflow-hidden bg-[#141C15] py-20 sm:py-28 px-4 flex items-center justify-center">
       {/* Background photograph, washed in candlelit forest green */}
-      <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&q=80&w=2000&h=1000')] bg-cover bg-center opacity-45 pointer-events-none" />
+      <div className="absolute inset-0 bg-[url('/pre/gallery-1.webp')] bg-cover bg-[center_35%] opacity-45 pointer-events-none" />
       <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 50% 35%, rgba(36,49,39,0.55) 0%, rgba(20,28,21,0.8) 60%, rgba(14,20,15,0.92) 100%)' }} />
       <div className="absolute inset-0 opacity-[0.08] mix-blend-overlay pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
 

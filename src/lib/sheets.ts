@@ -1,12 +1,14 @@
 import { getGuestNameFromPath } from './invite';
 
 // Web App URL from Apps Script (Deploy > Manage deployments).
-export const SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbyptuF7WUUGZG0uHVNgqP1k3JqSi52QCjUHHQMnLPQ_nDKtzRxAGwWMcUFsaAACm421dg/exec';
+// Left empty in the template: forms still show their thank-you state but nothing is saved
+// and no wishes are loaded. Paste a URL here (or set VITE_GOOGLE_APPS_SCRIPT_URL) to enable.
+export const SCRIPT_URL: string = import.meta.env.VITE_GOOGLE_APPS_SCRIPT_URL ?? '';
 
 export const submitToSheet = async (sheet: 'RSVP' | 'Wishes', data: Record<string, string>) => {
   // URL-encoded body is a "simple" request, so it avoids CORS preflight and
   // Apps Script parses it straight into e.parameter.
+  if (!SCRIPT_URL) return;
   const payload = new URLSearchParams({
     sheet,
     invitedAs: getGuestNameFromPath() ?? '',
@@ -28,6 +30,7 @@ export interface SheetWish {
 }
 
 export const fetchWishes = async (): Promise<SheetWish[]> => {
+  if (!SCRIPT_URL) return [];
   const res = await fetch(`${SCRIPT_URL}?sheet=Wishes`);
   const json = await res.json();
   return json.ok && Array.isArray(json.wishes) ? json.wishes : [];

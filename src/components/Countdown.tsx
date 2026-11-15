@@ -64,7 +64,7 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           viewport={{ once: true }}
           transition={{ duration: 1.5, ease }}
           src="/bgr.png"
-          alt="Ann and Crishan Crest"
+          alt="Chalani and Achintha Crest"
           className="w-24 sm:w-28 mx-auto mix-blend-multiply"
           style={{ filter: 'sepia(0.75) saturate(1.1) brightness(0.7) contrast(1.2)' }}
         />
@@ -135,9 +135,9 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           transition={{ duration: 1.4, delay: 0.6 }}
           className="font-serif italic font-medium text-lg sm:text-xl text-[#33241A] mt-10 sm:mt-12"
         >
-          Saturday, the twelfth of December
+          Sunday, the fourteenth of February
           <span className="block font-engraved not-italic font-semibold tracking-[0.4em] pl-[0.4em] text-[11px] text-[#5E431A] mt-2">
-            Two thousand twenty-six
+            Two thousand twenty-seven
           </span>
         </motion.p>
       </div>

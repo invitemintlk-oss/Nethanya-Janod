@@ -10,8 +10,8 @@ export function CountdownTimer() {
   }>({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
-    // August 09, 2026
-    const targetDate = new Date('2026-08-09T09:00:00').getTime();
+    // February 14, 2027
+    const targetDate = new Date('2027-02-14T11:00:00').getTime();
 
     const interval = setInterval(() => {
       const now = new Date().getTime();

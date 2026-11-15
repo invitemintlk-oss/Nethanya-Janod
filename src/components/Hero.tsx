@@ -129,7 +129,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
           <motion.img
             {...fadeUp(0.5)}
             src="/bgr.png"
-            alt="Ann and Crishan Crest"
+            alt="Chalani and Achintha Crest"
             className="w-[min(26vw,13svh)] max-w-[7.5rem] sm:w-28 h-auto object-contain mix-blend-multiply"
             style={{ filter: 'sepia(0.75) saturate(1.1) hue-rotate(-8deg) brightness(0.7) contrast(1.2)' }}
           />
@@ -159,9 +159,9 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
               transition={{ duration: 2, ease, delay: 1.4 }}
               style={letterpress}
-              className={`font-script ${INK} text-[min(17vw,8.5svh)] sm:text-[4.6rem] leading-[1.05] -mb-[1vh]`}
+              className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15] -mb-[1vh]`}
             >
-              Ann
+              Chalani
             </motion.h1>
 
             <div className="flex items-center justify-center gap-3 w-[62%] my-[0.4vh]">
@@ -189,7 +189,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               style={letterpress}
               className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15]`}
             >
-              Crishan
+              Achintha
             </motion.h1>
           </div>
 
@@ -200,11 +200,11 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             className="mt-[2.2vh] sm:mt-4 grid grid-cols-[1fr_auto_1fr] items-center w-full max-w-[17rem]"
           >
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
-              Saturday
+              Sunday
             </span>
-            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>12</span>
+            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>14</span>
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
-              December
+              February
             </span>
           </motion.div>
           <motion.p
@@ -212,7 +212,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             style={foil}
             className="font-engraved font-semibold tracking-[0.55em] pl-[0.55em] text-[12px] sm:text-[13px] mt-[1vh]"
           >
-            2026
+            2027
           </motion.p>
 
           {/* Ceremony */}

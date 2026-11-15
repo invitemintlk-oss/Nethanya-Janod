@@ -1,7 +1,16 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "motion/react";
+import { WEDDING } from "../config/wedding";
 
 const ease = [0.22, 1, 0.36, 1] as const;
+
+const CardDivider = () => (
+  <div className="flex items-center justify-center gap-[1.5cqw] w-[24cqw] my-[3cqw]">
+    <span className="h-px flex-1 bg-[#A8833F]/70" />
+    <span className="w-[1.2cqw] h-[1.2cqw] rotate-45 bg-[#A8833F]" />
+    <span className="h-px flex-1 bg-[#A8833F]/70" />
+  </div>
+);
 
 export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () => void, onMusicStart?: () => void }) {
   const [opened, setOpened] = useState(false);
@@ -109,15 +118,40 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
           transition={{ duration: 2, ease, delay: opened ? 0.8 : 0 }}
           className="absolute inset-0 pointer-events-none"
         >
-          <motion.img
-            src="/Luxury_Olive_Green_Wedding_Invitation-removebg-preview.png"
-            alt="Ann & Crishan wedding invitation"
-            draggable={false}
+          {/* Card box locked to the artwork's 427x584 ratio so the printed text stays aligned */}
+          <motion.div
             animate={opened ? { y: [0, -8, 0] } : { y: 0 }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 2.8 }}
-            className="w-full h-full object-contain select-none"
-            style={{ filter: 'drop-shadow(0 30px 35px rgba(40,30,15,0.35)) drop-shadow(0 6px 10px rgba(40,30,15,0.2))' }}
-          />
+            className="absolute inset-0 m-auto aspect-[427/584] [container-type:inline-size]"
+            style={{ height: 'min(600px, 72svh, calc(min(480px, 94vw) * 1.3677))' }}
+          >
+            <img
+              src="/Forest_Green_Botanical_Wedding_Invitation-removebg-preview.png"
+              alt={`${WEDDING.brideName} & ${WEDDING.groomName} wedding invitation`}
+              draggable={false}
+              className="w-full h-full object-contain select-none"
+              style={{ filter: 'drop-shadow(0 30px 35px rgba(40,30,15,0.35)) drop-shadow(0 6px 10px rgba(40,30,15,0.2))' }}
+            />
+
+            {/* Gold-printed wording */}
+            <div
+              className="absolute left-[18%] right-[19%] top-[37%] bottom-[22%] flex flex-col items-center justify-center text-center text-[#A07A35]"
+              style={{ textShadow: '0 1px 0 rgba(255,255,255,0.6)' }}
+            >
+              <p className="font-engraved font-semibold uppercase tracking-[0.22em] pl-[0.22em] text-[3.3cqw] leading-[1.45]">
+                A Special<br />Invitation
+              </p>
+              <CardDivider />
+              <p className="font-script text-[10.5cqw] leading-[1.05] my-[2cqw]">
+                {WEDDING.brideName} &amp;
+                <span className="block pl-[8cqw]">{WEDDING.groomName}</span>
+              </p>
+              <CardDivider />
+              <p className="font-engraved font-semibold tracking-[0.22em] pl-[0.22em] text-[3.3cqw]">
+                14 · 02 · 2027
+              </p>
+            </div>
+          </motion.div>
         </motion.div>
       </motion.div>
 
