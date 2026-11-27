@@ -2,7 +2,7 @@ import { getGuestNameFromPath } from './invite';
 
 // Web App URL from Apps Script (Deploy > Manage deployments).
 export const SCRIPT_URL =
-  'https://script.google.com/macros/s/AKfycbzCG5gAYZyFuLTxTq6ND7wdyieeyoUlrtr210pBPTCv1FrCwnAV9PUGc0AnzgmyWA0uWQ/exec';
+  'https://script.google.com/macros/s/AKfycbz8mXynkfjP4EoJXPDT4mtdyt1pKLK6NnC653tCYs2w2Yw_MHTr-8_SvWxopobBnF4L7A/exec';
 
 export const submitToSheet = async (sheet: 'RSVP' | 'Wishes', data: Record<string, string>) => {
   // URL-encoded body is a "simple" request, so it avoids CORS preflight and
