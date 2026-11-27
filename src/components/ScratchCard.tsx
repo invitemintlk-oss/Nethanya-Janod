@@ -8,7 +8,7 @@ interface ScratchCardProps {
 
 export const ScratchCard: React.FC<ScratchCardProps> = ({ 
   imageSrc, 
-  coverColor = '#C6AA76', 
+  coverColor = '#A8833F', 
   text = 'Scratch to reveal' 
 }) => {
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -94,7 +94,7 @@ export const ScratchCard: React.FC<ScratchCardProps> = ({
   return (
     <div 
       ref={containerRef}
-      className="relative w-full h-full mx-auto rounded-[50%] overflow-hidden shadow-xl border-4 border-[#C6AA76]/30 cursor-pointer"
+      className="relative w-full h-full mx-auto rounded-[50%] overflow-hidden shadow-xl border-4 border-[#A8833F]/30 cursor-pointer"
       onMouseDown={() => setIsDrawing(true)}
       onMouseUp={() => setIsDrawing(false)}
       onMouseLeave={() => setIsDrawing(false)}

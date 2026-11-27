@@ -3,10 +3,10 @@ import { Copy, Link as LinkIcon, MessageCircle } from 'lucide-react';
 import { Toaster, toast } from 'sonner';
 import { PREFIXES, Prefix, getDisplayName, buildInviteLink, buildInviteMessage } from './lib/invite';
 
-const label = 'block text-xs font-medium text-[#1A2216] mb-2 tracking-wide uppercase';
+const label = 'block text-xs font-medium text-[#33241A] mb-2 tracking-wide uppercase';
 const field =
-  'w-full px-4 py-3 rounded-md border border-[#C6AA76]/50 focus:ring-1 focus:ring-[#C6AA76] focus:border-[#C6AA76] outline-none bg-white text-[#1A2216] text-sm';
-const sectionTitle = 'text-xs text-[#C6AA76] mb-3 uppercase tracking-widest font-semibold';
+  'w-full px-4 py-3 rounded-md border border-[#A8833F]/40 focus:ring-1 focus:ring-[#A8833F] focus:border-[#A8833F] outline-none bg-white text-[#33241A] text-sm';
+const sectionTitle = 'text-xs text-[#A8833F] mb-3 uppercase tracking-widest font-semibold';
 
 export function AdminPage() {
   const [prefix, setPrefix] = useState<Prefix>('Mr.');
@@ -33,13 +33,14 @@ export function AdminPage() {
   };
 
   return (
-    <div className="min-h-screen bg-[#1A2216] py-12 px-4 sm:px-6 lg:px-8 font-sans flex items-center justify-center">
+    <div className="min-h-screen bg-[radial-gradient(ellipse_at_50%_40%,#FFFFFF_0%,#FBF7EE_60%,#F1E8D6_100%)] py-12 px-4 sm:px-6 lg:px-8 font-sans flex items-center justify-center">
       <Toaster position="top-center" />
-      <div className="w-full max-w-lg bg-[#FAF8F5] rounded-xl shadow-2xl overflow-hidden border border-[#C6AA76]/30">
+      <div className="w-full max-w-lg bg-[#FFFDF9] rounded-xl shadow-[0_30px_60px_-20px_rgba(120,90,40,0.25)] overflow-hidden border border-[#A8833F]/30">
         <div className="px-6 py-8 sm:p-10">
           <div className="text-center mb-8">
-            <h2 className="text-3xl font-display text-[#1A2216] mb-2">Invitation Generator</h2>
-            <p className="text-[#C6AA76] font-sans text-xs uppercase tracking-[0.2em]">Generate personalized links & messages</p>
+            <img src="/nj-crest.png" alt="" className="w-16 mx-auto mb-4" />
+            <h2 className="text-3xl font-display text-[#33241A] mb-2">Invitation Generator</h2>
+            <p className="text-[#8E6E36] font-sans text-xs uppercase tracking-[0.2em]">Generate personalized links & messages</p>
           </div>
 
           <form onSubmit={handleGenerate} className="space-y-6">
@@ -75,7 +76,7 @@ export function AdminPage() {
             <button
               type="submit"
               disabled={!guestName.trim()}
-              className="w-full flex items-center justify-center gap-2 px-6 py-4 rounded-md bg-[#1A2216] text-[#FAF8F5] font-sans text-xs tracking-[0.2em] uppercase hover:bg-[#2C3527] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+              className="w-full flex items-center justify-center gap-2 px-6 py-4 rounded-md bg-[#A8833F] text-white font-sans text-xs tracking-[0.2em] uppercase hover:bg-[#8E6E36] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
             >
               <LinkIcon className="w-4 h-4" />
               Generate Link
@@ -86,7 +87,7 @@ export function AdminPage() {
                 type="button"
                 onClick={() => generatedData && copy(generatedData.link, 'Link copied!')}
                 disabled={!generatedData}
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 border border-[#C6AA76] text-[#9A7F4C] rounded-md hover:bg-[#C6AA76]/10 transition-colors text-xs tracking-widest uppercase font-medium disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
+                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 border border-[#A8833F] text-[#8E6E36] rounded-md hover:bg-[#A8833F]/10 transition-colors text-xs tracking-widest uppercase font-medium disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-transparent"
               >
                 <Copy className="w-4 h-4" />
                 Copy Link Only
@@ -95,7 +96,7 @@ export function AdminPage() {
                 type="button"
                 onClick={() => generatedData && copy(generatedData.message, 'Message copied!')}
                 disabled={!generatedData}
-                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-[#C6AA76] text-white rounded-md hover:bg-[#B09460] transition-colors text-xs tracking-widest uppercase font-medium shadow-sm disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-[#C6AA76]"
+                className="flex-1 flex items-center justify-center gap-2 px-4 py-3 bg-[#8E6E36] text-white rounded-md hover:bg-[#74561F] transition-colors text-xs tracking-widest uppercase font-medium shadow-sm disabled:opacity-40 disabled:cursor-not-allowed disabled:hover:bg-[#8E6E36]"
               >
                 <MessageCircle className="w-4 h-4" />
                 Copy Full Message
@@ -105,26 +106,26 @@ export function AdminPage() {
 
           {generatedData && (
             <div className="mt-8 space-y-4">
-              <div className="p-5 bg-white border border-[#C6AA76]/30 rounded-md shadow-sm">
+              <div className="p-5 bg-white border border-[#A8833F]/30 rounded-md shadow-sm">
                 <p className={sectionTitle}>Greeting</p>
-                <p className="text-[#1A2216] font-serif text-lg italic">Dear {generatedData.displayName} ❤️</p>
+                <p className="text-[#33241A] font-serif text-lg italic">Dear {generatedData.displayName} ❤️</p>
               </div>
 
-              <div className="p-5 bg-white border border-[#C6AA76]/30 rounded-md shadow-sm">
+              <div className="p-5 bg-white border border-[#A8833F]/30 rounded-md shadow-sm">
                 <p className={sectionTitle}>Invitation Link</p>
                 <a
                   href={generatedData.link}
                   target="_blank"
                   rel="noreferrer"
-                  className="block text-sm text-[#1A2216] underline decoration-[#C6AA76] underline-offset-4 break-all"
+                  className="block text-sm text-[#33241A] underline decoration-[#A8833F] underline-offset-4 break-all"
                 >
                   {generatedData.link}
                 </a>
               </div>
 
-              <div className="p-5 bg-white border border-[#C6AA76]/30 rounded-md shadow-sm">
+              <div className="p-5 bg-white border border-[#A8833F]/30 rounded-md shadow-sm">
                 <p className={sectionTitle}>Full Message</p>
-                <p className="text-sm text-[#1A2216] whitespace-pre-wrap break-words leading-relaxed">{generatedData.message}</p>
+                <p className="text-sm text-[#33241A] whitespace-pre-wrap break-words leading-relaxed">{generatedData.message}</p>
               </div>
             </div>
           )}

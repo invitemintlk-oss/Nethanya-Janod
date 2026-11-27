@@ -3,11 +3,11 @@
 
 @theme {
   /* Cinematic Romantic Film Palette */
-  --color-brand-beige: #2C3527; /* Muted forest green */
-  --color-brand-beige-deep: #1A2216; /* Deep forest green */
+  --color-brand-beige: #D9C08A; /* Soft gold */
+  --color-brand-beige-deep: #FBF7EE; /* Ivory */
   --color-brand-champagne: #F5EFEB; /* Warm champagne */
-  --color-brand-ivory: #FAF8F5; /* Ivory */
-  --color-brand-gold: #C6AA76; /* Muted gold */
+  --color-brand-ivory: #FFFDF9; /* Ivory */
+  --color-brand-gold: #A8833F; /* Muted gold */
   --color-brand-gold-light: #E0CFA9;
   --color-brand-mocha: #3A2B24; /* Cinematic brown */
   --color-brand-sand: #E6DFD3; /* Cinematic warm grey/sand */

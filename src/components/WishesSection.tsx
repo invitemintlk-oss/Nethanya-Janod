@@ -70,7 +70,7 @@ export const WishesSection: React.FC = () => {
   const field = 'w-full bg-transparent border-b border-[#A8833F]/60 px-4 py-3 focus:outline-none focus:border-[#5E431A] font-serif italic font-medium text-xl text-center text-[#140D08] placeholder:text-[#5E4A39]/50 transition-colors';
 
   return (
-    <div className="relative w-full overflow-hidden bg-[#F3ECDF] py-20 sm:py-28 px-5">
+    <div className="relative w-full overflow-hidden bg-[#FBF8F1] py-20 sm:py-28 px-5">
       {/* Linen paper */}
       <div className="absolute inset-0 pointer-events-none bg-[radial-gradient(ellipse_at_center,rgba(251,247,239,0.8)_0%,rgba(236,226,208,0.95)_100%)]" />
       <div className="absolute inset-0 opacity-40 mix-blend-multiply pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
@@ -137,13 +137,13 @@ export const WishesSection: React.FC = () => {
                 <button
                   disabled={isSubmitting}
                   type="submit"
-                  className="bg-[#1E2A20] text-[#F3E9D2] border border-[#A8833F] outline outline-1 outline-offset-[3px] outline-[#A8833F]/50 px-10 py-4 font-engraved font-semibold text-[11px] uppercase tracking-[0.3em] hover:bg-[#141C15] transition-colors flex items-center justify-center gap-3 min-w-[220px] disabled:opacity-70"
+                  className="bg-[#A8833F] text-white border border-[#A8833F] outline outline-1 outline-offset-[3px] outline-[#A8833F]/50 px-10 py-4 font-engraved font-semibold text-[11px] uppercase tracking-[0.3em] hover:bg-[#8E6E36] transition-colors flex items-center justify-center gap-3 min-w-[220px] disabled:opacity-70"
                 >
                   {isSubmitting ? (
                     <Loader2 className="w-5 h-5 animate-spin" />
                   ) : (
                     <>
-                      <Send className="w-3.5 h-3.5 text-[#C6AA76]" strokeWidth={1.75} />
+                      <Send className="w-3.5 h-3.5 text-[#A8833F]" strokeWidth={1.75} />
                       Share Blessing
                     </>
                   )}

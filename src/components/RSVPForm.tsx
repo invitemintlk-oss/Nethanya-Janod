@@ -35,10 +35,9 @@ export const RSVPForm: React.FC = () => {
   const field = 'w-full bg-transparent border-b border-[#A8833F]/60 px-4 py-3 focus:outline-none focus:border-[#5E431A] font-serif italic font-medium text-xl text-center text-[#140D08] placeholder:text-[#5E4A39]/50 transition-colors';
 
   return (
-    <div className="w-full relative overflow-hidden bg-[#141C15] py-20 sm:py-28 px-4 flex items-center justify-center">
+    <div className="w-full relative overflow-hidden bg-[#FBF7EE] py-20 sm:py-28 px-4 flex items-center justify-center">
       {/* Background photograph, washed in candlelit forest green */}
-      <div className="absolute inset-0 bg-[url('/pre/gallery-1.webp')] bg-cover bg-[center_35%] opacity-45 pointer-events-none" />
-      <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 50% 35%, rgba(36,49,39,0.55) 0%, rgba(20,28,21,0.8) 60%, rgba(14,20,15,0.92) 100%)' }} />
+      <div className="absolute inset-0 pointer-events-none" style={{ background: 'radial-gradient(ellipse at 50% 35%, rgba(255,253,249,0.55) 0%, rgba(255,252,246,0.8) 60%, rgba(251,247,238,0.92) 100%)' }} />
       <div className="absolute inset-0 opacity-[0.08] mix-blend-overlay pointer-events-none bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
 
       <motion.div
@@ -46,7 +45,7 @@ export const RSVPForm: React.FC = () => {
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: true }}
         transition={{ duration: 1.2, ease: [0.22, 1, 0.36, 1] }}
-        className="relative z-10 w-full max-w-2xl bg-[#FBF7EF] p-2.5 sm:p-3 shadow-[0_40px_80px_-20px_rgba(0,0,0,0.7)]"
+        className="relative z-10 w-full max-w-2xl bg-[#FBF7EF] p-2.5 sm:p-3 shadow-[0_40px_80px_-20px_rgba(120,90,40,0.22)]"
       >
         <div className="border border-[#A8833F]/70 p-1.5">
           <div className="relative border border-[#A8833F]/35 px-6 py-12 sm:px-14 sm:py-16 text-center">
@@ -116,7 +115,7 @@ export const RSVPForm: React.FC = () => {
                           onClick={() => setFormData({ ...formData, guests: n })}
                           className={`py-2.5 border font-bodoni text-xl transition-colors ${
                             formData.guests === n
-                              ? 'bg-[#1E2A20] border-[#1E2A20] text-[#F3E9D2]'
+                              ? 'bg-[#A8833F] border-[#A8833F] text-white'
                               : 'border-[#A8833F]/60 text-[#140D08] hover:bg-[#A8833F]/10'
                           }`}
                         >
@@ -141,7 +140,7 @@ export const RSVPForm: React.FC = () => {
                     <button
                       disabled={status === 'loading'}
                       type="submit"
-                      className="bg-[#1E2A20] text-[#F3E9D2] border border-[#A8833F] outline outline-1 outline-offset-[3px] outline-[#A8833F]/50 px-10 py-4 font-engraved font-semibold text-[11px] uppercase tracking-[0.3em] hover:bg-[#141C15] transition-colors flex items-center justify-center min-w-[220px]"
+                      className="bg-[#A8833F] text-white border border-[#A8833F] outline outline-1 outline-offset-[3px] outline-[#A8833F]/50 px-10 py-4 font-engraved font-semibold text-[11px] uppercase tracking-[0.3em] hover:bg-[#8E6E36] transition-colors flex items-center justify-center min-w-[220px]"
                     >
                       {status === 'loading' ? <Loader2 className="w-5 h-5 animate-spin" /> : 'Confirm Attendance'}
                     </button>
@@ -154,11 +153,11 @@ export const RSVPForm: React.FC = () => {
             </AnimatePresence>
 
             <div className="mt-14 pt-8 border-t border-[#A8833F]/40">
-              <p className="font-engraved font-semibold uppercase tracking-[0.3em] text-[10px] text-[#5E431A] mb-4">RSVP Contacts</p>
+              <p className="font-engraved font-semibold uppercase tracking-[0.3em] text-[10px] text-[#5E431A] mb-4">RSVP (Regrets Only)</p>
               <div className="space-y-3">
                 {[
-                  { name: 'W.A.S. Kumara', phone: '0777 538717' },
-                  { name: 'W.P.C. Lakshitha', phone: '071 9319741' },
+                  { name: 'Nethanya', phone: '+94 70 328 5282' },
+                  { name: 'Janod', phone: '+94 76 838 4980' },
                 ].map((c) => (
                   <a key={c.phone} href={`tel:${c.phone.replace(/\s/g, '')}`} className="block group">
                     <span className="font-serif italic font-medium text-lg text-[#33241A]">{c.name}</span>

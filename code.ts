@@ -1,14 +1,14 @@
 /**
- * Chalani & Achintha — Google Apps Script backend for RSVP and Wishes.
+ * Nethanya & Janod — Google Apps Script backend for RSVP and Wishes.
  *
  * Paste this whole file into Extensions > Apps Script > Code.gs of the sheet:
- * https://docs.google.com/spreadsheets/d/1ZX9DmtG4u_-7OGqJhbhGa0ZteCkDEfPr4NBmXsmEl6w/edit
+ * https://docs.google.com/spreadsheets/d/1nlxVIniD-mDCSwkH07540722RFGsQdlHrkPxHzvlMQI/edit
  *
  * Run `setupSheets` once from the editor to create the "RSVP" and "Wishes"
  * tabs with headers. They are also created automatically on first submission.
  */
 
-var SPREADSHEET_ID = '1ZX9DmtG4u_-7OGqJhbhGa0ZteCkDEfPr4NBmXsmEl6w';
+var SPREADSHEET_ID = '1nlxVIniD-mDCSwkH07540722RFGsQdlHrkPxHzvlMQI';
 
 var SHEETS = {
   RSVP: {
@@ -25,8 +25,8 @@ var SHEETS = {
   },
 };
 
-var HEADER_BG = '#1A2216';
-var HEADER_FG = '#FAF8F5';
+var HEADER_BG = '#A8833F';
+var HEADER_FG = '#FFFFFF';
 
 /** Receives form submissions from the website. */
 function doPost(e) {
@@ -84,7 +84,7 @@ function doGet(e) {
     return jsonResponse_({ ok: true, wishes: wishes });
   }
 
-  return jsonResponse_({ ok: true, message: 'Chalani & Achintha wedding endpoint is running.' });
+  return jsonResponse_({ ok: true, message: 'Nethanya & Janod wedding endpoint is running.' });
 }
 
 /** Run once from the Apps Script editor to create both tabs with headers. */

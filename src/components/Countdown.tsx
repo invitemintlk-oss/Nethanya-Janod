@@ -49,7 +49,7 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
   ];
 
   return (
-    <div className="w-full relative overflow-hidden bg-[#F3ECDF] py-24 sm:py-32 px-5">
+    <div className="w-full relative overflow-hidden bg-[#FBF8F1] py-24 sm:py-32 px-5">
       {/* Linen paper + faint photograph */}
       <div className="absolute inset-0 pointer-events-none">
         <img src="/00.jpg" alt="" className="w-full h-full object-cover" style={{ filter: 'sepia(0.35)' }} />
@@ -63,10 +63,9 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 1.5, ease }}
-          src="/bgr.png"
-          alt="Chalani and Achintha Crest"
-          className="w-24 sm:w-28 mx-auto mix-blend-multiply"
-          style={{ filter: 'sepia(0.75) saturate(1.1) brightness(0.7) contrast(1.2)' }}
+          src="/nj-crest.png"
+          alt="Nethanya and Janod crest"
+          className="w-24 sm:w-28 mx-auto"
         />
 
         <motion.div
@@ -135,7 +134,7 @@ export const Countdown: React.FC<CountdownProps> = ({ targetDate }) => {
           transition={{ duration: 1.4, delay: 0.6 }}
           className="font-serif italic font-medium text-lg sm:text-xl text-[#33241A] mt-10 sm:mt-12"
         >
-          Sunday, the fourteenth of February
+          Thursday, the twenty-first of January
           <span className="block font-engraved not-italic font-semibold tracking-[0.4em] pl-[0.4em] text-[11px] text-[#5E431A] mt-2">
             Two thousand twenty-seven
           </span>

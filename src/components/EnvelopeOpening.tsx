@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "motion/react";
 import { WEDDING } from "../config/wedding";
+import { getGuestNameFromPath } from "../lib/invite";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
@@ -15,9 +16,7 @@ const CardDivider = () => (
 export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () => void, onMusicStart?: () => void }) {
   const [opened, setOpened] = useState(false);
 
-  const params = new URLSearchParams(window.location.search);
-  const prefix = params.get('prefix');
-  const guestName = params.get('name');
+  const guestName = getGuestNameFromPath();
 
   useEffect(() => {
     if (opened) {
@@ -34,7 +33,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
     <div
       className="relative min-h-[100svh] w-full overflow-hidden flex flex-col items-center justify-center px-4"
       style={{
-        background: 'radial-gradient(ellipse at 50% 45%, #F7F1E6 0%, #EBE1CF 60%, #D9CCB4 100%)',
+        background: 'radial-gradient(ellipse at 50% 45%, #FFFFFF 0%, #FBF7EE 60%, #F1E8D6 100%)',
       }}
     >
       {/* Linen texture */}
@@ -52,7 +51,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
         </p>
         {guestName && (
           <p className="font-script text-[2rem] sm:text-[2.4rem] leading-tight text-[#140D08] mt-1">
-            {prefix ? `${prefix} ` : ''}{guestName}
+            {guestName}
           </p>
         )}
       </motion.div>
@@ -82,7 +81,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
           style={{ filter: 'drop-shadow(0 30px 35px rgba(40,30,15,0.35)) drop-shadow(0 6px 10px rgba(40,30,15,0.2))' }}
         >
         <motion.img
-          src="/Forest_Green_Royal_Crest_Envelope-removebg-preview.png"
+          src="/Ivory and Gold NJ Crest Envelope.png"
           alt="Sealed invitation envelope"
           draggable={false}
           initial={false}
@@ -100,7 +99,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
         {/* Glint across the wax seal before opening */}
         {!opened && (
           <motion.div
-            className="absolute z-20 left-1/2 top-[57%] w-[17%] aspect-square -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none"
+            className="absolute z-20 left-1/2 top-[59%] w-[14%] aspect-square -translate-x-1/2 -translate-y-1/2 rounded-full pointer-events-none"
             style={{ background: 'radial-gradient(circle, rgba(255,240,200,0.45), transparent 65%)' }}
             animate={{ opacity: [0, 0.9, 0], scale: [0.8, 1.15, 0.8] }}
             transition={{ duration: 2.8, repeat: Infinity, ease: 'easeInOut', delay: 2 }}
@@ -118,15 +117,15 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
           transition={{ duration: 2, ease, delay: opened ? 0.8 : 0 }}
           className="absolute inset-0 pointer-events-none"
         >
-          {/* Card box locked to the artwork's 427x584 ratio so the printed text stays aligned */}
+          {/* Card box locked to the artwork's 1070x1470 ratio so the printed text stays aligned */}
           <motion.div
             animate={opened ? { y: [0, -8, 0] } : { y: 0 }}
             transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut', delay: 2.8 }}
-            className="absolute inset-0 m-auto aspect-[427/584] [container-type:inline-size]"
-            style={{ height: 'min(600px, 72svh, calc(min(480px, 94vw) * 1.3677))' }}
+            className="absolute inset-0 m-auto aspect-[1070/1470] [container-type:inline-size]"
+            style={{ height: 'min(600px, 72svh, calc(min(480px, 94vw) * 1.3738))' }}
           >
             <img
-              src="/Forest_Green_Botanical_Wedding_Invitation-removebg-preview.png"
+              src="/Ivory and Gold Ornate Invitation Set.png"
               alt={`${WEDDING.brideName} & ${WEDDING.groomName} wedding invitation`}
               draggable={false}
               className="w-full h-full object-contain select-none"
@@ -135,7 +134,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
 
             {/* Gold-printed wording */}
             <div
-              className="absolute left-[18%] right-[19%] top-[37%] bottom-[22%] flex flex-col items-center justify-center text-center text-[#A07A35]"
+              className="absolute left-[19%] right-[19%] top-[34%] bottom-[24%] flex flex-col items-center justify-center text-center text-[#A07A35]"
               style={{ textShadow: '0 1px 0 rgba(255,255,255,0.6)' }}
             >
               <p className="font-engraved font-semibold uppercase tracking-[0.22em] pl-[0.22em] text-[3.3cqw] leading-[1.45]">
@@ -148,7 +147,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
               </p>
               <CardDivider />
               <p className="font-engraved font-semibold tracking-[0.22em] pl-[0.22em] text-[3.3cqw]">
-                14 · 02 · 2027
+                21 · 01 · 2027
               </p>
             </div>
           </motion.div>
@@ -164,7 +163,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
       >
         <button
           onClick={() => setOpened(true)}
-          className="font-engraved font-semibold uppercase tracking-[0.32em] text-[10px] sm:text-[11px] text-[#F3E9D2] bg-[#26331F] hover:bg-[#1A2416] px-7 py-3 rounded-[2px] shadow-[0_8px_20px_rgba(26,36,22,0.3)] border border-[#A8833F]/60 transition-colors"
+          className="font-engraved font-semibold uppercase tracking-[0.32em] text-[10px] sm:text-[11px] text-white bg-[#A8833F] hover:bg-[#8E6E36] px-7 py-3 rounded-[2px] shadow-[0_8px_20px_rgba(168,131,63,0.3)] border border-[#A8833F]/60 transition-colors"
         >
           Open Invitation
         </button>

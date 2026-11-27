@@ -66,12 +66,12 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
   return (
     <div
       ref={containerRef}
-      className="relative h-[100svh] min-h-[640px] w-full overflow-hidden flex items-center justify-center bg-[#EFE6D6] sm:bg-[#16201A]"
+      className="relative h-[100svh] min-h-[640px] w-full overflow-hidden flex items-center justify-center bg-[#FBF7EE] sm:bg-[#FBF7EE]"
     >
-      {/* Desktop backdrop: hunter green with a candlelit vignette */}
+      {/* Desktop backdrop: soft ivory vignette */}
       <div
         className="absolute inset-0 hidden sm:block"
-        style={{ background: 'radial-gradient(ellipse at 50% 40%, #2B3A2E 0%, #1A251D 55%, #0F1611 100%)' }}
+        style={{ background: 'radial-gradient(ellipse at 50% 40%, #FFFFFF 0%, #FBF7EE 55%, #F1E8D6 100%)' }}
       />
       <div className="absolute inset-0 hidden sm:block opacity-[0.07] mix-blend-overlay bg-[url('https://www.transparenttextures.com/patterns/linen.png')]" />
 
@@ -81,11 +81,11 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 2, ease }}
         style={{ y, scale }}
-        className="relative h-full w-full sm:h-[92vh] sm:w-auto sm:aspect-[1536/2752] sm:shadow-[0_40px_80px_-20px_rgba(0,0,0,0.6),0_0_0_1px_rgba(198,170,118,0.25)]"
+        className="relative h-full w-full sm:h-[92vh] sm:w-auto sm:aspect-[931/1690] sm:shadow-[0_40px_80px_-20px_rgba(120,90,40,0.2),0_0_0_1px_rgba(198,170,118,0.25)]"
       >
         {/* Stretched to fit on phones so the whole gilded frame stays visible */}
         <img
-          src="/Gemini_Generated_Image_34rdvr34rdvr34rd.jpg"
+          src="/Ivory Rococo Floral Certificate Border.png"
           alt=""
           className="absolute inset-0 w-full h-full object-fill"
         />
@@ -128,10 +128,9 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
           {/* Crest */}
           <motion.img
             {...fadeUp(0.5)}
-            src="/bgr.png"
-            alt="Chalani and Achintha Crest"
-            className="w-[min(26vw,13svh)] max-w-[7.5rem] sm:w-28 h-auto object-contain mix-blend-multiply"
-            style={{ filter: 'sepia(0.75) saturate(1.1) hue-rotate(-8deg) brightness(0.7) contrast(1.2)' }}
+            src="/nj-crest.png"
+            alt="Nethanya and Janod crest"
+            className="w-[min(26vw,13svh)] max-w-[7.5rem] sm:w-28 h-auto object-contain"
           />
 
           <motion.p
@@ -139,7 +138,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             style={letterpress}
             className={`font-engraved font-semibold uppercase tracking-[0.28em] text-[9.5px] sm:text-[11px] ${GOLD} mt-[2.4vh] sm:mt-5`}
           >
-            Together with their families
+            Together with their parents
           </motion.p>
 
           <motion.p
@@ -161,7 +160,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               style={letterpress}
               className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15] -mb-[1vh]`}
             >
-              Chalani
+              Nethanya
             </motion.h1>
 
             <div className="flex items-center justify-center gap-3 w-[62%] my-[0.4vh]">
@@ -189,7 +188,7 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
               style={letterpress}
               className={`font-script ${INK} text-[min(15vw,7.6svh)] sm:text-[4.2rem] leading-[1.15]`}
             >
-              Achintha
+              Janod
             </motion.h1>
           </div>
 
@@ -200,11 +199,11 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
             className="mt-[2.2vh] sm:mt-4 grid grid-cols-[1fr_auto_1fr] items-center w-full max-w-[17rem]"
           >
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
-              Sunday
+              Thursday
             </span>
-            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>14</span>
+            <span className={`font-bodoni ${INK} text-[min(2.6rem,6svh)] sm:text-5xl leading-none px-4`}>21</span>
             <span className={`font-engraved font-semibold uppercase tracking-[0.2em] text-[10px] sm:text-[11px] ${SEPIA} border-y border-[#8E6E36]/70 py-1.5`}>
-              February
+              January
             </span>
           </motion.div>
           <motion.p
@@ -218,12 +217,12 @@ export const Hero: React.FC<HeroProps> = ({ guestName }) => {
           {/* Ceremony */}
           <motion.div {...fadeUp(2.7)} style={letterpress} className="mt-[2vh] sm:mt-4 flex flex-col items-center">
             <p className={`font-serif italic font-medium text-[15px] sm:text-[17px] ${SEPIA}`}>
-              Holy Mass at eleven o&rsquo;clock in the morning
+              Poruwa ceremony at 9.05 in the morning
             </p>
             <p className={`font-engraved font-semibold uppercase tracking-[0.18em] text-[12px] sm:text-[14px] ${INK} mt-[0.8vh]`}>
-              St. Joseph&rsquo;s Church
+              Jubilee Ballroom, Galle Face Hotel
             </p>
-            <p className={`font-serif italic font-semibold text-[14px] sm:text-[15px] ${GOLD}`}>Wennappuwa, Sri Lanka</p>
+            <p className={`font-serif italic font-semibold text-[14px] sm:text-[15px] ${GOLD}`}>Colombo, Sri Lanka</p>
           </motion.div>
 
           {guestName && (

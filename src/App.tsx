@@ -74,7 +74,7 @@ export default function App() {
     );
   }
 
-  const weddingDate = new Date("2027-02-14T11:00:00");
+  const weddingDate = new Date("2027-01-21T09:05:00");
 
   return (
     <div className="font-sans text-stone-800 bg-brand-ivory overflow-hidden selection:bg-brand-beige-deep/20">
@@ -102,20 +102,15 @@ export default function App() {
       </div>
 
       {/* 11. Final scene — closing card */}
-      <footer className="relative min-h-[90svh] flex items-center justify-center overflow-hidden bg-[#0E140F] text-[#F3E9D2] py-24">
+      <footer className="relative min-h-[90svh] flex items-center justify-center overflow-hidden bg-[#FBF7EE] text-[#33241A] py-24">
         <motion.div
           className="absolute inset-0"
           initial={{ scale: 1.1 }}
           whileInView={{ scale: 1 }}
           transition={{ duration: 10, ease: "easeOut" }}
         >
-          <img
-            src="/pre/gallery-4.webp"
-            alt="Chalani and Achintha sunset"
-            className="w-full h-full object-cover opacity-55"
-          />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#0E140F] via-[#0E140F]/70 to-[#0E140F]/40" />
-          <div className="absolute inset-0" style={{ background: 'radial-gradient(ellipse at 50% 45%, transparent 30%, rgba(14,20,15,0.75) 100%)' }} />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#FBF7EE] via-[#FBF7EE]/70 to-[#FBF7EE]/40" />
+          <div className="absolute inset-0" style={{ background: 'radial-gradient(ellipse at 50% 45%, transparent 30%, rgba(251,247,238,0.75) 100%)' }} />
         </motion.div>
 
         {/* Floating gold dust */}
@@ -134,36 +129,35 @@ export default function App() {
         >
           {/* Crest, gilded */}
           <img
-            src="/bgr.png"
-            alt="Chalani and Achintha Crest"
-            className="w-24 sm:w-28 mb-8 mix-blend-screen"
-            style={{ filter: 'invert(1) sepia(1) saturate(2.2) hue-rotate(-12deg) brightness(0.85)' }}
+            src="/nj-crest.png"
+            alt="Nethanya and Janod crest"
+            className="w-24 sm:w-28 mb-8"
           />
 
-          <p className="font-serif italic font-medium text-2xl sm:text-3xl leading-snug text-[#F3E9D2] drop-shadow-md max-w-md">
+          <p className="font-serif italic font-medium text-2xl sm:text-3xl leading-snug text-[#33241A] max-w-md">
             &ldquo;We look forward to celebrating this beautiful beginning with you.&rdquo;
           </p>
 
           <div className="flex items-center justify-center gap-3 w-40 my-8">
-            <span className="h-px flex-1 bg-gradient-to-l from-[#C6AA76] to-transparent" />
-            <span className="w-1.5 h-1.5 rotate-45 border border-[#C6AA76]" />
-            <span className="h-px flex-1 bg-gradient-to-r from-[#C6AA76] to-transparent" />
+            <span className="h-px flex-1 bg-gradient-to-l from-[#A8833F] to-transparent" />
+            <span className="w-1.5 h-1.5 rotate-45 border border-[#A8833F]" />
+            <span className="h-px flex-1 bg-gradient-to-r from-[#A8833F] to-transparent" />
           </div>
 
-          <p className="font-engraved font-semibold uppercase tracking-[0.42em] pl-[0.42em] text-[10px] sm:text-[11px] text-[#C6AA76]">
+          <p className="font-engraved font-semibold uppercase tracking-[0.42em] pl-[0.42em] text-[10px] sm:text-[11px] text-[#A8833F]">
             With love
           </p>
-          <h2 className="font-script text-[3.6rem] sm:text-8xl leading-[1.15] text-[#F6EEDC] drop-shadow-lg">
-            Chalani &amp; Achintha
+          <h2 className="font-script text-[3.6rem] sm:text-8xl leading-[1.15] text-[#2A1E12]">
+            Nethanya &amp; Janod
           </h2>
-          <span className="font-engraved font-semibold tracking-[0.45em] pl-[0.45em] text-[11px] sm:text-xs text-[#E6D3A3] mt-2">
-            14 · 02 · 2027
+          <span className="font-engraved font-semibold tracking-[0.45em] pl-[0.45em] text-[11px] sm:text-xs text-[#8E6E36] mt-2">
+            21 · 01 · 2027
           </span>
 
-          <div className="mt-20 pt-6 border-t border-[#C6AA76]/25 w-full max-w-xs">
-            <p className="text-[#F3E9D2]/60 text-[9px] sm:text-[10px] font-engraved font-semibold tracking-[0.25em] uppercase text-center leading-relaxed">
+          <div className="mt-20 pt-6 border-t border-[#A8833F]/25 w-full max-w-xs">
+            <p className="text-[#5E431A]/70 text-[9px] sm:text-[10px] font-engraved font-semibold tracking-[0.25em] uppercase text-center leading-relaxed">
               Want a beautiful wedding website like this? <br className="sm:hidden" />
-              Create yours with <a target="_blank" rel="noreferrer" className="text-[#C6AA76] hover:text-white transition-colors underline underline-offset-4 ml-1" href="https://wa.me/94707819074">invitemint</a>
+              Create yours with <a target="_blank" rel="noreferrer" className="text-[#A8833F] hover:text-[#5E431A] transition-colors underline underline-offset-4 ml-1" href="https://wa.me/94707819074">invitemint</a>
             </p>
           </div>
         </motion.div>
