@@ -2,10 +2,13 @@ import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Loader2 } from 'lucide-react';
 import { submitToSheet } from '../lib/sheets';
+import { getGuestNameFromPath } from '../lib/invite';
 
 export const RSVPForm: React.FC = () => {
+  // Prefilled with the guest's name from their personal invitation link (/admin).
+  const invitedName = getGuestNameFromPath() ?? '';
   const [formData, setFormData] = useState({
-    fullName: '',
+    fullName: invitedName,
     guests: '1',
     dietaryNotes: '',
   });
@@ -24,7 +27,7 @@ export const RSVPForm: React.FC = () => {
       });
 
       setStatus('success');
-      setFormData({ fullName: '', guests: '1', dietaryNotes: '' });
+      setFormData({ fullName: invitedName, guests: '1', dietaryNotes: '' });
     } catch (error) {
       console.error('Error sending RSVP: ', error);
       setStatus('error');

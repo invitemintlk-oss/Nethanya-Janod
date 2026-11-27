@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Send, Loader2 } from 'lucide-react';
 import { fetchWishes, submitToSheet } from '../lib/sheets';
+import { getGuestNameFromPath } from '../lib/invite';
 
 interface Wish {
   id: string;
@@ -22,7 +23,9 @@ const getRelativeTime = (date: Date) => {
 
 export const WishesSection: React.FC = () => {
   const [wishes, setWishes] = useState<Wish[]>([]);
-  const [formData, setFormData] = useState({ name: '', message: '' });
+  // Prefilled with the guest's name from their personal invitation link (/admin).
+  const invitedName = getGuestNameFromPath() ?? '';
+  const [formData, setFormData] = useState({ name: invitedName, message: '' });
   const [isSubmitting, setIsSubmitting] = useState(false);
 
   useEffect(() => {
@@ -58,7 +61,7 @@ export const WishesSection: React.FC = () => {
       
       // Prepend the new wish to the list
       setWishes(prev => [newWish, ...prev]);
-      setFormData({ name: '', message: '' });
+      setFormData({ name: invitedName, message: '' });
     } catch (error) {
       console.error('Error submitting wish: ', error);
     } finally {

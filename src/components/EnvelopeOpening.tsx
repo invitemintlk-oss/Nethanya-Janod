@@ -47,7 +47,7 @@ export function EnvelopeOpening({ onComplete, onMusicStart }: { onComplete: () =
         className="relative z-10 text-center mb-6 sm:mb-8"
       >
         <p className="font-engraved font-semibold uppercase tracking-[0.3em] text-[10px] sm:text-[11px] text-[#5E431A]">
-          {guestName ? 'Addressed to' : 'You are cordially invited'}
+          You are cordially invited
         </p>
         {guestName && (
           <p className="font-script text-[2rem] sm:text-[2.4rem] leading-tight text-[#140D08] mt-1">
