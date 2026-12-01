@@ -13,7 +13,7 @@ export const Location: React.FC = () => {
       town: "Jubilee Ballroom · Colombo",
       detail: "9.05 in the morning",
       mapUrl: "https://maps.google.com/maps?q=Galle+Face+Hotel,+Colombo",
-      image: "/galle-face-hotel.png",
+      image: "/galle-face-hotel-evening.jpg",
     }
   ];
 
@@ -65,9 +65,9 @@ export const Location: React.FC = () => {
                 transition={{ duration: 1.4, ease, delay: index * 0.15 }}
                 className="flex-1 flex flex-col items-center text-center group"
               >
-                {/* Arched gilt frame */}
-                <div className="relative w-[min(78vw,20rem)] p-[6px] rounded-t-[999px] border border-[#A8833F]/80 shadow-[0_30px_60px_-15px_rgba(120,90,40,0.22)]">
-                  <div className="relative w-full aspect-[4/5] overflow-hidden rounded-t-[999px] border border-[#A8833F]/40">
+                {/* Gilt frame — matches the photo's shape so nothing is cropped */}
+                <div className="relative w-[min(90vw,38rem)] p-[6px] rounded-[4px] border border-[#A8833F]/80 shadow-[0_30px_60px_-15px_rgba(120,90,40,0.22)]">
+                  <div className="relative w-full aspect-[1024/683] overflow-hidden rounded-[2px] border border-[#A8833F]/40">
                     <motion.img
                       src={venue.image}
                       alt={venue.name}
@@ -75,7 +75,7 @@ export const Location: React.FC = () => {
                       whileInView={{ scale: 1 }}
                       viewport={{ once: true }}
                       transition={{ duration: 6, ease: 'easeOut' }}
-                      className="w-full h-full object-cover transition-transform duration-[2s] group-hover:scale-105"
+                      className="w-full h-full object-cover"
                       style={{ filter: 'sepia(0.2) saturate(0.95) brightness(1.02)' }}
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-[#A8833F]/10 via-transparent to-[#33241A]/10 pointer-events-none" />
